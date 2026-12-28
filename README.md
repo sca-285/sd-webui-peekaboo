@@ -17,6 +17,9 @@ Peekaboo is an adult-image workflow extension for **Forge, reForge and Forge Neo
 
 The image-style presets are **Photo**, **Semi-real** and **Anime & cartoon**. They provide starting values for detection and, when Refine is enabled, for the inpainting pass. The values can be changed under **Fine-tuning**.
 
+<p><img src="docs/refine-panel.webp" width="400" alt="The Peekaboo Refine panel">
+<img src="docs/censor-panel.webp" width="400" alt="The Peekaboo Censor script"></p>
+
 ## Detection models
 
 The detector downloads on first use into `models/nudenet`: about 12 MB for **320n** and about 100 MB for **640m**. The extension checks downloads before use and can retry an incomplete or invalid file. If the larger model cannot be obtained, it falls back to 320n and reports the model used in the generation information. You can also download [640m.onnx](https://github.com/notAI-tech/NudeNet/releases/download/v3.4-weights/640m.onnx) and place it in `models/nudenet`.
